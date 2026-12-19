@@ -1,4 +1,4 @@
-# Super Metroid Map Rando
+# Super Metroid Classic Map Rando
 
 This repository is a clone of the map rando project, version 113, which randomly rearranges how the Super Metroid rooms connect to each other, creating fresh randomized worlds for players to explore. You can play a 113 seed at [Classic Map Rando](https://classicmaprando.com).
 
